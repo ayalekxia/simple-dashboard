@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    min-height: 100vh;
+}
+
+.nav-bar{
+    grid-column: 1 / span 1;
+    grid-row: 1 / span 4;
+    background-color: #1992d4;
+}
+
+.header{
+    background-color: #ffffff;
+    grid-column: 2/ 2;
+    grid-row: 1 / 1;
+    box-shadow: 5px 10px 8px 1px #000000;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+    min-height: 10vh;
+}
+.top-header{
+    grid-row: 1 / 1;
+    display: grid;
+    grid-template-columns: 600px 1fr;
+}
+.top-header .search{
+    grid-column: 1 / 1;
+    border: 1px solid purple;
+}
+.top-header .profile-shortcuts{
+    grid-column: 2 / 2;
+    border: 1px solid purple;
+}
+.bottom-header{
+    grid-row: 2 / 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.bottom-header .main-profile{
+    grid-column: 1 / 1;
+    border: 1px solid purple;
+}
+.bottom-header .act-buttons{
+    grid-column: 2 / 2;
+    border: 1px solid purple;
+}
+
+.content{
+    background-color: #e2e8f0;
+    grid-column: 2 / 2;
+    grid-row: 2 / span 3;
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 3fr 2fr;
+}
+.projects{
+    grid-column: 1 / 1;
+    grid-row: 1 / span 2;
+    border: 1px solid green;
+    display: grid;
+    grid-template-rows: 30px 1fr;
+}
+.projects h2{
+    grid-row: 1 / span 1;
+}
+.projects .cards-container{
+    grid-row: 2 / span 1;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.card{
+    border: 1px solid red;
+}
+
+.news{
+    grid-column: 2/2;
+    grid-row: 1/1;
+    border: 1px solid green;
+    display: grid;
+    grid-template-rows: 30px 1fr;
+}
+.news h2{
+    grid-row: 1 / span 1;
+}
+.news .cards-container{
+    grid-row: 2 / span 1;
+    border: 1px solid black;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    
+}
+
+.trends{
+    grid-column: 2/2;
+    grid-row: 2/2;
+    border: 1px solid green;
+    display: grid;
+    grid-template-rows: 30px 1fr;
+
+}
+.trends h2{
+    grid-row: 1 / span 1;
+}
+.trends .cards-container{
+    grid-row: 2 / span 1;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: repeat(4, 1fr);
+}
